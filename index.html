@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Match-3 - Resmi Web Sitesi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e1e2f 0%, #0f0f1a 100%);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* HEADER / HERO BÖLÜMÜ */
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            max-width: 800px;
+        }
+
+        .game-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            background: linear-gradient(45deg, #ff4e50, #f9d423, #00c9ff, #e100ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            color: #b3b3cc;
+            margin-bottom: 30px;
+        }
+
+        /* PLAY STORE BUTONU */
+        .btn-playstore {
+            display: inline-flex;
+            align-items: center;
+            background-color: #000000;
+            border: 2px solid #33334d;
+            border-radius: 12px;
+            padding: 12px 28px;
+            color: #fff;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+        }
+
+        .btn-playstore:hover {
+            transform: translateY(-3px);
+            border-color: #00c9ff;
+            box-shadow: 0 15px 25px rgba(0, 201, 255, 0.3);
+        }
+
+        .btn-playstore img {
+            width: 32px;
+            height: 32px;
+            margin-right: 12px;
+        }
+
+        .btn-text {
+            text-align: left;
+        }
+
+        .btn-text .sub {
+            font-size: 0.75rem;
+            color: #aaa;
+            display: block;
+        }
+
+        .btn-text .main {
+            font-size: 1.1rem;
+            font-weight: bold;
+        }
+
+        /* ÖZELLİKLER BÖLÜMÜ */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            width: 90%;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 16px;
+            padding: 25px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+
+        .feature-card h3 {
+            color: #00c9ff;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .feature-card p {
+            color: #a0a0b8;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        /* GİZLİLİK POLITIKASI (PLAY STORE İÇİN ZORUNLU) */
+        .privacy-section {
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 16px;
+            max-width: 800px;
+            width: 90%;
+            padding: 30px;
+            margin: 20px 0 60px;
+            border-left: 4px solid #f9d423;
+        }
+
+        .privacy-section h2 {
+            font-size: 1.5rem;
+            color: #f9d423;
+            margin-bottom: 15px;
+        }
+
+        .privacy-section p {
+            color: #ccc;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 20px;
+            color: #666;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="game-title">Ultimate Match-3</h1>
+        <p class="tagline">Rengarenk şekerleri eşleştir, özel bombaları patlat ve seviyeleri geç!</p>
+        
+        <!-- Google Play İndirme Butonu -->
+        <a href="#" class="btn-playstore">
+            <svg width="32" height="32" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-right:12px;">
+                <path d="M99.617 8.057a31.848 31.848 0 0 0-18.115 5.518l242.02 242.02 68.647-68.647L99.617 8.057z" fill="#00f076"/>
+                <path d="M22.023 37.108A31.854 31.854 0 0 0 16 56.125v399.75c0 6.98 2.25 13.435 6.068 18.665l249.25-249.25L22.023 37.108z" fill="#00d2ff"/>
+                <path d="M323.522 325.595l-68.647-68.647-249.25 249.25c5.33 3.93 11.96 6.202 19.142 6.202 6.8 0 13.15-2.04 18.45-5.55l280.305-181.255z" fill="#ff3a44"/>
+                <path d="M472.932 231.525l-80.76-52.22-72.33 72.335 72.33 72.33 80.76-52.215c15.22-9.84 23.07-25.03 23.07-40.115s-7.85-30.275-23.07-40.12z" fill="#ffe000"/>
+            </svg>
+            <div class="btn-text">
+                <span class="sub">ŞİMDİ İNDİR</span>
+                <span class="main">Google Play</span>
+            </div>
+        </a>
+    </header>
+
+    <!-- OYUN ÖZELLİKLERİ -->
+    <section class="features">
+        <div class="feature-card">
+            <h3>🍬 Renkli Grafikler</h3>
+            <p>Canlı renkler ve akıcı görsel efektlerle göz alıcı bir bulmaca deneyimi.</p>
+        </div>
+        <div class="feature-card">
+            <h3>💣 Özel Şekerler</h3>
+            <p>4'lü ve 5'li eşleştirmeler yaparak çizgili şekerler ve renk bombaları oluştur!</p>
+        </div>
+        <div class="feature-card">
+            <h3>🏆 Zorlu Seviyeler</h3>
+            <p>Gittikçe zorlaşan puan hedefleri ve sınırlı hamle sayısı ile stratejini konuştur.</p>
+        </div>
+    </section>
+
+    <!-- GİZLİLİK POLİTİKASI (PLAY STORE İÇİN ZORUNLU) -->
+    <section class="privacy-section">
+        <h2>Gizlilik Politikası (Privacy Policy)</h2>
+        <p><strong>Ultimate Match-3</strong> oyunu olarak kullanıcılarımızın gizliliğine önem veriyoruz.</p>
+        <p>• Bu oyun hiçbir kişisel verinizi (isim, e-posta, konum vb.) toplamaz veya sunucularda saklamaz.</p>
+        <p>• Oyun içi ilerlemeniz ve yüksek skorlarınız tamamen cihazınızda yeral olarak tutulur.</p>
+        <p>• Oyunumuz 13 yaş altı çocuklar dahil tüm yaş grupları için tamamen güvenlidir ve zararlı içerik barındırmaz.</p>
+        <p>Herhangi bir sorunuz için bizimle iletişime geçebilirsiniz: <em>destek@oyunadiniz.com</em></p>
+    </section>
+
+    <footer>
+        &copy; 2026 Ultimate Match-3. Tüm hakları saklıdır.
+    </footer>
+
+</body>
+</html>
